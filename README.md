@@ -28,8 +28,8 @@ After printing the mount you may need to sand the inside of the capsule-shaped h
 
 Attach the mount to the headset like this:
 
-<img width="1265" height="673" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3688.jpeg" />
+<img width="250" height="300" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3688.jpeg" />
 
 You may need to purchase some attachment parts shown here but this is what it will look like assembled:
 
-<img width="1000" height="600" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3693.jpeg"/>
+<img width="250" height="300" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3693.jpeg"/>
