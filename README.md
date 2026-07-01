@@ -93,6 +93,8 @@ The entire build will look like this:
 
 (You will need two sets of this for both eyes)
 
-
 <img width="300" height="350" alt="image" src=""/>
 
+To start, glue the IR LEDs in the sockets, then manipulate the anode and cathode of the LEDs around the back of the eye tracking mount to so they don't protrude into where the headset would be, it sould look similar to this:
+
+<img width="200" height="250" alt="image" src=""/>
