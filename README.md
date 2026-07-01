@@ -86,7 +86,13 @@ This is where the difficulty comes in, the Quest 3 is proabably the worst headse
 You will need:
 - 3D printed mounts
 - A bunch of [electrical components]("put the link here")
+- Ability to solder things
 
-I'm done typing for today bruh
+## Wiring:
+The entire build will look like this:
 
-to be continued...
+(You will need two sets of this for both eyes)
+
+
+<img width="300" height="350" alt="image" src=""/>
+
