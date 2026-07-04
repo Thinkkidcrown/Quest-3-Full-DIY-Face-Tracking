@@ -28,11 +28,11 @@ After printing the mount you may need to sand the inside of the capsule-shaped h
 
 Attach the mount to the headset like this:
 
-<img width="230" height="300" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3688.jpeg" />
+<img width="230" height="300" alt="image of Quest 3 Mouth tracking mount" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3688.jpeg" />
 
 You may need to purchase some attachment parts shown here but this is what it will look like assembled:
 
-<img width="250" height="300" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3693.jpeg"/>
+<img width="250" height="300" alt="image of fully assembled mouth tracking setup" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/b992565ae699784c7e6356d16f035843c315bad0/Images/IMG_3693.jpeg"/>
 
 The way to get the absolute best tracking quality is with even lighting, unless you face a very bright light when playing VR at all times, you need to find a way to get stable lighting onto your mouth so the camera can identify what it's even looking at
 
@@ -40,7 +40,7 @@ Side note: if you have a facial interface that leaves a lot of room in the nose 
 
 I, for instance, use a reading light that hangs from the screw attaching the camera to the mount and is gripped steadily to the side of the headset:
 
-<img width="250" height="350" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/0ffeb8b2be4e622a1d8fc3c36795f1df40ffecee/Images/IMG_3694.jpeg"/>
+<img width="250" height="350" alt="reading light attachment example image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/0ffeb8b2be4e622a1d8fc3c36795f1df40ffecee/Images/IMG_3694.jpeg"/>
 
 Though, I think it would be a lot cleaner if you had a camera without an IR pass-filter so you can put IR LEDs and not look like an idiot with a lamp lighting up your mouth
 
@@ -55,7 +55,7 @@ VRCFT and Baballonia can be used to get both eye and mouth tracking, with correc
 ## Baballonia:
 The calibration in Baballonia is not an easy process, unlike the eye tracking, there is no "calibrate" button, sadly you must manually adjust the sliders to make sure your mouth is tracked exactly how it should. For me, it seems that spending a bit of time just tweaking and messing around with the sliders is the most optimal way to get an accurate calibration. I really recommend that you take a look through the values every so often make sure that no expressions are missed when you make movements.
 
-<img width="400" height="400" alt="image" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/fbc597dbb1881f99b7f4e8dd7a7a44841ee7aed5/Images/Screenshot%202026-06-30%20095134.png"/>
+<img width="400" height="400" alt="babble screenshot" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/fbc597dbb1881f99b7f4e8dd7a7a44841ee7aed5/Images/Screenshot%202026-06-30%20095134.png"/>
 
 This is my personal settings that most definitely do not correlate with what other's settings will be
 
@@ -85,7 +85,7 @@ This is where the difficulty comes in, the Quest 3 is proabably the worst headse
 
 You will need:
 - 3D printed mounts
-- A bunch of [electrical components]("put the link here")
+- A bunch of electrical components
 - Ability to solder things
 
 ## Wiring:
@@ -93,8 +93,43 @@ The entire build will look like this:
 
 (You will need two sets of this for both eyes)
 
-<img width="300" height="350" alt="image" src=""/>
+<img width="300" height="350" alt="diagram of eye tracking wiring" src=""/>
 
 To start, glue the IR LEDs in the sockets, then manipulate the anode and cathode of the LEDs around the back of the eye tracking mount to so they don't protrude into where the headset would be, it sould look similar to this:
 
-<img width="200" height="250" alt="image" src=""/>
+<img width="200" height="250" alt="back of eye tracking mount ring" src=""/>
+
+Group up all of the wires (e.g. with tape) and then run them through under the facial interface. Make sure to [wrap up the camera ribbon](https://docs.eyetrackvr.dev/how_to_build/preparing_cameras) with something like electrical tape to insure no damamge will occur when bending the ribbon.
+
+Once you have confirmed that all the wires can exit through under the facial interface safely you can remove the rings and solder the wires to ESP32 and attach the new camera like so:
+
+You must remove the camera already on the ESP32, you can refer back to the [EyeTrackVR](https://docs.eyetrackvr.dev/how_to_build/preparing_xiao) docs for instructions on how to do that
+
+<img width="200" height="250" alt="image of wires soldered to the ESP32" src=""/>
+
+Use the 3D printed side mount for holding the ESP32:
+
+<img width="200" height="250" alt="image of a secured ESP32 in the mount" src=""/>
+
+Once the wiring is done and the whole setup is secured it will look something like this:
+
+<img width="200" height="250" alt="image of full eye tracking and mouth tracking attachment" src=""/>
+
+## Firmware
+Use the EyeTrackVR firmware flasher that can be found [here](https://docs.eyetrackvr.dev/firmware_guide/firmware)
+
+I'm not writing another essay on firmware flashing just look at the website right there
+
+## Baballonia Guide
+Once the cameras are set up with the proper firmware, you can send the feed to Baballonia
+
+p.s. it might be a good idea to test that the IR LEDs actually are emmiting
+
+<img width="200" height="250" alt="image of baballonia with both eyes and mouth cam active" src=""/>
+
+as shown [here](https://docs.eyetrackvr.dev/software_guide/eyetrackvr_app_guide) it is a good idea to make sure the camera has the best view possible to insure quality tracking
+
+Now hit the calibrate button and follow the steps, sadly we have to adjust some more sliders in the calibration tab (this is only for those on the new test branch to get eye expressions)
+
+## ETVR App Guide
+idfk
