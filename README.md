@@ -120,6 +120,11 @@ Use the EyeTrackVR firmware flasher that can be found [here](https://docs.eyetra
 
 I'm not writing another essay on firmware flashing just look at the website right there
 
+## USB Wiring
+There is two USB cables from each of the eyes (3 cables if doing mouth tracking) you will need the USB hub attached to the headset somewhere to connect multiple USBs to your PC, for example my setup looks like this:
+
+<img width="200" height="250" alt="image of usb hub on back of headset with cables going downward" src=""/>
+
 ## Baballonia Guide
 Once the cameras are set up with the proper firmware, you can send the feed to Baballonia
 
