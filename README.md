@@ -138,3 +138,7 @@ Now hit the calibrate button and follow the steps, sadly we have to adjust some 
 
 ## ETVR App Guide
 idfk
+
+
+# Conclusion
+This should be everything you need for full face tracking! If you have any questions or suggestions to add to this readme, then DM me on Discord: Thinkkidcrown
