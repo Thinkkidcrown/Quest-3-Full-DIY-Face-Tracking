@@ -112,6 +112,10 @@ Use the EyeTrackVR firmware flasher that can be found [here](https://docs.eyetra
 
 I'm not writing another essay on firmware flashing just look at the website
 
+---
+
+But I will say that it is very important to have a cable that actually transfers data. If you have the exact same model of ESP32 that I give, you should be able to plug in the camera and flash the firmware without pressing any buttons.
+
 ## Setup
 Once you have confirmed that all the wires can exit through under the facial interface safely you can remove the rings and solder the wires to ESP32 and attach the new camera like so:
 
@@ -140,8 +144,8 @@ as shown [here](https://docs.eyetrackvr.dev/software_guide/eyetrackvr_app_guide)
 Now hit the calibrate button and follow the steps, sadly we have to adjust some more sliders in the calibration tab (this is only for those on the new test branch to get eye expressions)
 
 ## ETVR App Guide
-idfk
-
+Yea no, I'm not writing a guide for this, their app is really bad
+just look [here](https://docs.eyetrackvr.dev/software_guide/eyetrackvr_app_guide) if you really need to use ETVR, otherwise I *strongly* suggest Baballonia
 
 # Conclusion
 This should be everything you need for full face tracking! If you have any questions or suggestions to add to this readme, then DM me on Discord: Thinkkidcrown
