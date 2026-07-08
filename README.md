@@ -95,15 +95,25 @@ The entire build will look like this:
 
 <img width="300" height="350" alt="diagram of eye tracking wiring" src=""/>
 
-To start, glue the IR LEDs in the sockets, then manipulate the anode and cathode of the LEDs around the back of the eye tracking mount to so they don't protrude into where the headset would be, it sould look similar to this:
+To start, place the IR LEDs in the sockets, you can glue them if you have trouble keeping them still, then manipulate the wires of the LEDs around the back of the eye tracking mount to so they don't protrude into where the headset would be, it sould look similar to this:
 
 <img width="200" height="250" alt="back of eye tracking mount ring" src=""/>
 
+<img width="200" height="250" alt="side view of eye tracking mount ring" src=""/>
+
+p.s. it might be a good idea to test that the IR LEDs actually are emmiting before permanently putting them on
+
 Group up all of the wires (e.g. with tape) and then run them through under the facial interface. Make sure to [wrap up the camera ribbon](https://docs.eyetrackvr.dev/how_to_build/preparing_cameras) with something like electrical tape to insure no damamge will occur when bending the ribbon.
 
-Once you have confirmed that all the wires can exit through under the facial interface safely you can remove the rings and solder the wires to ESP32 and attach the new camera like so:
+You must remove the camera already on the ESP32 and replace it with the longer one, you can refer back to the [EyeTrackVR](https://docs.eyetrackvr.dev/how_to_build/preparing_xiao) docs for instructions on how to do that
 
-You must remove the camera already on the ESP32, you can refer back to the [EyeTrackVR](https://docs.eyetrackvr.dev/how_to_build/preparing_xiao) docs for instructions on how to do that
+## Firmware
+Use the EyeTrackVR firmware flasher that can be found [here](https://docs.eyetrackvr.dev/firmware_guide/firmware)
+
+I'm not writing another essay on firmware flashing just look at the website
+
+## Setup
+Once you have confirmed that all the wires can exit through under the facial interface safely you can remove the rings and solder the wires to ESP32 and attach the new camera like so:
 
 <img width="200" height="250" alt="image of wires soldered to the ESP32" src=""/>
 
@@ -115,11 +125,6 @@ Once the wiring is done and the whole setup is secured it will look something li
 
 <img width="200" height="250" alt="image of full eye tracking and mouth tracking attachment" src=""/>
 
-## Firmware
-Use the EyeTrackVR firmware flasher that can be found [here](https://docs.eyetrackvr.dev/firmware_guide/firmware)
-
-I'm not writing another essay on firmware flashing just look at the website right there
-
 ## USB Wiring
 There is two USB cables from each of the eyes (3 cables if doing mouth tracking) you will need the USB hub attached to the headset somewhere to connect multiple USBs to your PC, for example my setup looks like this:
 
@@ -127,8 +132,6 @@ There is two USB cables from each of the eyes (3 cables if doing mouth tracking)
 
 ## Baballonia Guide
 Once the cameras are set up with the proper firmware, you can send the feed to Baballonia
-
-p.s. it might be a good idea to test that the IR LEDs actually are emmiting
 
 <img width="200" height="250" alt="image of baballonia with both eyes and mouth cam active" src=""/>
 
