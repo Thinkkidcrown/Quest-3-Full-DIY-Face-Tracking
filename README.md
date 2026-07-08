@@ -97,11 +97,15 @@ The entire build will look like this:
 
 To start, place the IR LEDs in the sockets, you can glue them if you have trouble keeping them still, then manipulate the wires of the LEDs around the back of the eye tracking mount to so they don't protrude into where the headset would be, it sould look similar to this:
 
-<img width="200" height="250" alt="back of eye tracking mount ring" src=""/>
+<img width="200" height="250" alt="back of eye tracking mount ring" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/5c245be17ba7700a24eac7f4d2973f8cec591bda/Images/IMG_3742.jpeg"/>
 
-<img width="200" height="250" alt="side view of eye tracking mount ring" src=""/>
+<img width="200" height="250" alt="side view of eye tracking mount ring" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/5c245be17ba7700a24eac7f4d2973f8cec591bda/Images/IMG_3785.jpeg"/> <img width="200" height="250" alt="side view of eye tracking mount ring" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/5c245be17ba7700a24eac7f4d2973f8cec591bda/Images/IMG_3787.jpeg"/>
+
+---------^ Front ^ ---------------------- ^ Back ^-----------------------------------
 
 p.s. it might be a good idea to test that the IR LEDs actually are emmiting before permanently putting them on
+
+---
 
 Group up all of the wires (e.g. with tape) and then run them through under the facial interface. Make sure to [wrap up the camera ribbon](https://docs.eyetrackvr.dev/how_to_build/preparing_cameras) with something like electrical tape to insure no damamge will occur when bending the ribbon.
 
