@@ -127,7 +127,7 @@ Once you have confirmed that all the wires can exit through under the facial int
 
 Use the 3D printed side mount for holding the ESP32:
 
-<img width="200" height="250" alt="image of a secured ESP32 in the mount" src=""/>
+<img width="200" height="250" alt="image of a secured ESP32 in the mount" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/359e55f03d04791d1b2d4702b33cf48ca04f024b/Images/IMG_3790.jpeg"/>
 
 Once the wiring is done and the whole setup is secured it will look something like this:
 
@@ -136,7 +136,7 @@ Once the wiring is done and the whole setup is secured it will look something li
 ## USB Wiring
 There is two USB cables from each of the eyes (3 cables if doing mouth tracking) you will need the USB hub attached to the headset somewhere to connect multiple USBs to your PC, for example my setup looks like this:
 
-<img width="200" height="250" alt="image of usb hub on back of headset with cables going downward" src=""/>
+<img width="200" height="250" alt="image of usb hub on back of headset with cables going downward" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/359e55f03d04791d1b2d4702b33cf48ca04f024b/Images/IMG_3807.jpeg"/>
 
 ## Baballonia Guide
 Once the cameras are set up with the proper firmware, you can send the feed to Baballonia
