@@ -133,7 +133,7 @@ Use the 3D printed side mount for holding the ESP32:
 
 Once the wiring is done and the whole setup is secured it will look something like this:
 
-<img width="200" height="250" alt="image of full eye tracking and mouth tracking attachment" src=""/>
+<img width="200" height="250" alt="image of full eye tracking and mouth tracking attachment" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/bf409a12c2013cf1899d72392b650e8b0d70f566/Images/IMG_3789.jpeg"/>
 
 ## USB Wiring
 There is two USB cables from each of the eyes (3 cables if doing mouth tracking) you will need the USB hub attached to the headset somewhere to connect multiple USBs to your PC, for example my setup looks like this:
