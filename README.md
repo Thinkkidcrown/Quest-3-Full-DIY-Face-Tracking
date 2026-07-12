@@ -1,5 +1,7 @@
 # Quest-3-Full-DIY-Face-Tracking
-This is going to be a load of information that will not seem very professional at all, but there is some details that others haven't seemed to share as well.
+This is going to be a load of information that will not seem very professional at all, but there is some details that others haven't seemed to share.
+
+I will try to make this a copyable as possible so others can benefit from it
 
 ---
 
@@ -13,7 +15,7 @@ This project requires tools and parts that you may need your own money to buy
 | Spare wires |
 | Soldering Iron |
 
-p.s. add some more to this list, it doesn't cover all of the stuff you need to buy
+I need to add some more to this list, it doesn't cover all of the stuff you need to buy
 
 ---
 
@@ -141,7 +143,7 @@ There is two USB cables from each of the eyes (3 cables if doing mouth tracking)
 ## Baballonia Guide
 Once the cameras are set up with the proper firmware, you can send the feed to Baballonia
 
-<img width="200" height="250" alt="image of baballonia with both eyes and mouth cam active" src=""/>
+<img width="200" height="250" alt="image of baballonia with both eyes and mouth cam active" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/e167e5ea1d85e5df1671738fc47dd8d7c18539af/Images/Screenshot%202026-07-11%20115112.png"/>
 
 as shown [here](https://docs.eyetrackvr.dev/software_guide/eyetrackvr_app_guide) it is a good idea to make sure the camera has the best view possible to insure quality tracking
 
