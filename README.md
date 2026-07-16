@@ -9,11 +9,16 @@ I will try to make this a copyable as possible so others can benefit from it
 
 This project requires tools and parts that you may need your own money to buy
 
-| Needed materials |
+| Needed parts |
 |---|
 | 3D printer |
 | Spare wires |
 | Soldering Iron |
+| IR LEDs x6 |
+| XIAO ESP32 x2 |
+| OV2640 160* camera x2 |
+| USB C to USB cables |
+| USB Hub |
 
 I need to add some more to this list, it doesn't cover all of the stuff you need to buy
 
@@ -125,7 +130,7 @@ But I will say that it is very important to have a cable that actually transfers
 ## Setup
 Once you have confirmed that all the wires can exit through under the facial interface safely you can remove the rings and solder the wires to ESP32 and attach the new camera like so:
 
-<img width="200" height="250" alt="image of wires soldered to the ESP32" src=""/>
+<img width="200" height="250" alt="image of wires soldered to the ESP32" src="https://github.com/Thinkkidcrown/Quest-3-Full-DIY-Face-Tracking/blob/10aaaa6c0bf654240fe33df7471d8cad4200e038/Images/IMG_3820.jpeg"/>
 
 Use the 3D printed side mount for holding the ESP32:
 
