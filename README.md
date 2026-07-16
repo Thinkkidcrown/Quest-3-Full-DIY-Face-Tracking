@@ -159,4 +159,6 @@ Yea no, I'm not writing a guide for this, their app is really bad
 just look [here](https://docs.eyetrackvr.dev/software_guide/eyetrackvr_app_guide) if you really need to use ETVR, otherwise I *strongly* suggest Baballonia
 
 # Conclusion
+There has been changes to some of the mounts compared to the images so don't worry if yours doesn't match it exactly
+
 This should be everything you need for full face tracking! If you have any questions or suggestions to add to this readme, then DM me on Discord: Thinkkidcrown
